@@ -1,0 +1,151 @@
+{
+  "name": "TRACK VAULT",
+  "version": 1,
+  "totalAlbums": 3815,
+  "genres": [
+    {
+      "name": "Classical",
+      "albumCount": 729,
+      "files": [
+        {
+          "file": "classical_001.json",
+          "albums": 729,
+          "songs": 13284,
+          "bytes": 5990654
+        }
+      ]
+    },
+    {
+      "name": "Country",
+      "albumCount": 234,
+      "files": [
+        {
+          "file": "country_001.json",
+          "albums": 234,
+          "songs": 3620,
+          "bytes": 1409092
+        }
+      ]
+    },
+    {
+      "name": "Electronic",
+      "albumCount": 230,
+      "files": [
+        {
+          "file": "electronic_001.json",
+          "albums": 230,
+          "songs": 3356,
+          "bytes": 1325495
+        }
+      ]
+    },
+    {
+      "name": "Hip-Hop-Rap",
+      "albumCount": 288,
+      "files": [
+        {
+          "file": "hip_hop_rap_001.json",
+          "albums": 288,
+          "songs": 5053,
+          "bytes": 1964022
+        }
+      ]
+    },
+    {
+      "name": "Indie",
+      "albumCount": 137,
+      "files": [
+        {
+          "file": "indie_001.json",
+          "albums": 137,
+          "songs": 1985,
+          "bytes": 766572
+        }
+      ]
+    },
+    {
+      "name": "Jazz",
+      "albumCount": 643,
+      "files": [
+        {
+          "file": "jazz_001.json",
+          "albums": 643,
+          "songs": 8686,
+          "bytes": 3556197
+        }
+      ]
+    },
+    {
+      "name": "K-Pop",
+      "albumCount": 203,
+      "files": [
+        {
+          "file": "k_pop_001.json",
+          "albums": 203,
+          "songs": 2377,
+          "bytes": 911236
+        }
+      ]
+    },
+    {
+      "name": "Latin",
+      "albumCount": 235,
+      "files": [
+        {
+          "file": "latin_001.json",
+          "albums": 235,
+          "songs": 3482,
+          "bytes": 1315315
+        }
+      ]
+    },
+    {
+      "name": "Metal",
+      "albumCount": 298,
+      "files": [
+        {
+          "file": "metal_001.json",
+          "albums": 298,
+          "songs": 5216,
+          "bytes": 2044886
+        }
+      ]
+    },
+    {
+      "name": "Pop",
+      "albumCount": 250,
+      "files": [
+        {
+          "file": "pop_001.json",
+          "albums": 250,
+          "songs": 2832,
+          "bytes": 1132493
+        }
+      ]
+    },
+    {
+      "name": "R&B",
+      "albumCount": 192,
+      "files": [
+        {
+          "file": "r_b_001.json",
+          "albums": 192,
+          "songs": 3367,
+          "bytes": 1310804
+        }
+      ]
+    },
+    {
+      "name": "Rock",
+      "albumCount": 376,
+      "files": [
+        {
+          "file": "rock_001.json",
+          "albums": 376,
+          "songs": 7350,
+          "bytes": 2856912
+        }
+      ]
+    }
+  ]
+}
